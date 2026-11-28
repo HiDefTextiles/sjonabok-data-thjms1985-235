@@ -1,0 +1,17 @@
+name,kind,axis,period,status,mismatch,close
+thjms1985-235_400_p1,edging,x,24,unit,0.0000,1
+thjms1985-235_400_p2,border,x,32,unit,0.0000,1
+thjms1985-235_400_p3,edging,x,20,unit,0.0000,1
+thjms1985-235_400_p4,border,x,20,unit,0.0000,
+thjms1985-235_400_p5,border,x,35,unit,0.0000,0
+thjms1985-235_400_p6,border,x,,none,,
+thjms1985-235_400_p7,border,x,26,unit,0.0000,1
+thjms1985-235_400_p8,border,x,28,unit,0.0000,1
+thjms1985-235_400_p9,edging,x,28,unit,0.0000,
+thjms1985-235_402_p1,border,x,28,unit,0.0000,1
+thjms1985-235_402_p2,border,x,26,unit,0.0000,1
+thjms1985-235_402_p3,border,x,8,unit,0.0000,
+thjms1985-235_402_p4,border,x,28,near,0.0010,
+thjms1985-235_402_p5,border,x,6,unit,0.0000,1
+thjms1985-235_402_p6,border,x,8,unit,0.0000,1
+thjms1985-235_402_p7,edging,x,4,unit,0.0000,1
